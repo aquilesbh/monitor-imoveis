@@ -748,6 +748,10 @@
     "https://gadeimoveis.com.br/imovel/apartamento-cinquentenario-belo-horizonte-mg-2-quartos-70m2-3661": {
       "titulo": "3661",
       "primeira_vez": "10/11/2026 08:04"
+    },
+    "https://gadeimoveis.com.br/imovel/apartamento-havai-belo-horizonte-mg-2-quartos-52m2-3857": {
+      "titulo": "3857",
+      "primeira_vez": "29/11/2026 08:48"
     }
   },
   "malta": {
@@ -812,7 +816,7 @@
       "primeira_vez": "05/10/2026 15:23"
     },
     "https://www.maltaimoveis.com.br/imovel/loja-para-alugar-no-bairro-havai/11981": {
-      "titulo": "< < < <",
+      "titulo": "‹",
       "primeira_vez": "09/10/2026 06:49"
     },
     "https://www.maltaimoveis.com.br/imovel/apartamento-para-alugar-no-bairro-palmeiras-de-2-quartos-2-vagas/14123": {
@@ -1018,11 +1022,11 @@
       "primeira_vez": "05/10/2026 15:23"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/1080-rua-senhora-do-porto/870701036-20": {
-      "titulo": "R$ 2.400 Mensal",
+      "titulo": "R$ 2.300 Mensal",
       "primeira_vez": "22/10/2026 05:43"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/1080-rua-senhora-do-porto/870701036-19": {
-      "titulo": "R$ 2.500 Mensal",
+      "titulo": "R$ 2.450 Mensal",
       "primeira_vez": "22/10/2026 05:43"
     },
     "https://www.remax.com.br/pt-br/imoveis/cobertura/alugar/belo-horizonte/351-rua-boqueirao/870701005-124": {
@@ -1556,6 +1560,10 @@
     "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/1600-rua-senhora-do-porto/870251062-217": {
       "titulo": "R$ 2.900 Mensal",
       "primeira_vez": "28/11/2026 08:42"
+    },
+    "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/430-rua-dois-mil-duzentos-e-vinte-e-sete/870701005-133": {
+      "titulo": "R$ 1.800 Mensal",
+      "primeira_vez": "29/11/2026 08:48"
     }
   },
   "dual_imoveis": {},
@@ -2070,27 +2078,27 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "28/11/2026 08:42"
+      "primeira_vez": "29/11/2026 08:48"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
-      "titulo": "NOVO",
-      "primeira_vez": "28/11/2026 08:42"
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "29/11/2026 08:48"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-cooktop-e-2-vagas-de-garagem/9939": {
       "titulo": "TEM PROPOSTA",
-      "primeira_vez": "28/11/2026 08:42"
+      "primeira_vez": "29/11/2026 08:48"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
       "titulo": "NOVO",
-      "primeira_vez": "28/11/2026 08:42"
+      "primeira_vez": "29/11/2026 08:48"
     },
     "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "28/11/2026 08:42"
+      "primeira_vez": "29/11/2026 08:48"
     },
     "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "28/11/2026 08:42"
+      "primeira_vez": "29/11/2026 08:48"
     }
   },
   "a_mineira": {
