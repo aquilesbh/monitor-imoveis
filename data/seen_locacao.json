@@ -211,6 +211,10 @@
     "https://www.bihainimoveis.com.br/imovel/apartamento-belo-horizonte-2-quartos-46-m/AP9712-BIHA?from=rent": {
       "titulo": "AP9712-BIHA",
       "primeira_vez": "25/11/2026 09:45"
+    },
+    "https://www.bihainimoveis.com.br/imovel/casa-belo-horizonte-3-quartos-92-m/CA0645-BIHA?from=rent": {
+      "titulo": "CA0645-BIHA",
+      "primeira_vez": "01/12/2026 17:30"
     }
   },
   "palmeiras": {},
@@ -330,6 +334,10 @@
     "https://www.grimoveis.com.br/imovel/apartamento-para-alugar-havai-belo-horizonte-mg/70770": {
       "titulo": "NOVO",
       "primeira_vez": "28/11/2026 08:42"
+    },
+    "https://www.grimoveis.com.br/imovel/apartamento-para-alugar-palmeiras-belo-horizonte-mg/70783": {
+      "titulo": "NOVO",
+      "primeira_vez": "01/12/2026 17:30"
     }
   },
   "sensale": {
@@ -904,7 +912,7 @@
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.maltaimoveis.com.br/imovel/apartamento-com-lazer-completo-no-bairro-palmeiras/12295": {
-      "titulo": "< < < <",
+      "titulo": "‹",
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.maltaimoveis.com.br/imovel/andar-corrido-para-aluguel-no-palmeiras/12892": {
@@ -1054,7 +1062,7 @@
       "primeira_vez": "07/11/2026 06:57"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/133-rua-julio-de-castilho/870701002-134": {
-      "titulo": "R$ 2.200 Mensal",
+      "titulo": "R$ 2.100 Mensal",
       "primeira_vez": "11/11/2026 07:45"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/870701036-26": {
@@ -2078,23 +2086,23 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "30/11/2026 09:55"
+      "primeira_vez": "01/12/2026 17:30"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "30/11/2026 09:55"
+      "primeira_vez": "01/12/2026 17:30"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
       "titulo": "NOVO",
-      "primeira_vez": "30/11/2026 09:55"
+      "primeira_vez": "01/12/2026 17:30"
     },
     "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "30/11/2026 09:55"
+      "primeira_vez": "01/12/2026 17:30"
     },
     "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "30/11/2026 09:55"
+      "primeira_vez": "01/12/2026 17:30"
     }
   },
   "a_mineira": {

@@ -1330,6 +1330,10 @@
     "https://www.grimoveis.com.br/imovel/apartamento-a-venda-havai-belo-horizonte-mg/70752": {
       "titulo": "NOVO",
       "primeira_vez": "26/11/2026 07:11"
+    },
+    "https://www.grimoveis.com.br/imovel/casa-a-venda-estrela-do-oriente-belo-horizonte-mg/70788": {
+      "titulo": "NOVO",
+      "primeira_vez": "01/12/2026 15:18"
     }
   },
   "sensale": {
@@ -2020,6 +2024,14 @@
     "https://www.genesisimoveis.com.br/imovel/compre-apartamento-de-03-quartos-no-bairro-betania-belo-horizonte-mg-r42000000/5019": {
       "titulo": "Apto 3 quartos | Betânia - Belo Horizonte",
       "primeira_vez": "28/11/2026 06:35"
+    },
+    "https://www.genesisimoveis.com.br/imovel/vende-se-apto-02-quartos-bairro-betania-bh-mg-r32000000/7182": {
+      "titulo": "Apto 2 quartos | Estrela do Oriente - Belo Horizonte",
+      "primeira_vez": "01/12/2026 15:18"
+    },
+    "https://www.genesisimoveis.com.br/imovel/vende-se-casa-geminada-03-quartos-bairro-palmeiras-bh-mg-r78900000/5721": {
+      "titulo": "Casa Geminada | Palmeiras - Belo Horizonte",
+      "primeira_vez": "01/12/2026 15:18"
     }
   },
   "vpr": {
@@ -2820,6 +2832,10 @@
     "https://gadeimoveis.com.br/imovel/apartamento-palmeiras-belo-horizonte-mg-2-quartos-50m2-3855": {
       "titulo": "3855",
       "primeira_vez": "28/11/2026 06:35"
+    },
+    "https://gadeimoveis.com.br/imovel/area-privativa-cinquentenario-belo-horizonte-mg-3-quartos-3858": {
+      "titulo": "3858",
+      "primeira_vez": "01/12/2026 15:18"
     }
   },
   "malta": {
@@ -2882,7 +2898,7 @@
       "primeira_vez": "14/08/2026 14:20"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/venda/belo-horizonte/530-rua-lindolfo-deodoro/870691030-2": {
-      "titulo": "R$ 595.000",
+      "titulo": "R$ 620.000",
       "primeira_vez": "14/08/2026 14:20"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/venda/belo-horizonte/870701002-63": {
@@ -4656,6 +4672,14 @@
     "https://www.remax.com.br/pt-br/imoveis/cobertura/venda/belo-horizonte/309-rua-maria-beatriz/870701004-110": {
       "titulo": "R$ 590.000",
       "primeira_vez": "28/11/2026 06:35"
+    },
+    "https://www.remax.com.br/pt-br/imoveis/apartamento/venda/belo-horizonte/920-avenida-dom-joao-vi/870701004-111": {
+      "titulo": "R$ 325.000",
+      "primeira_vez": "01/12/2026 15:18"
+    },
+    "https://www.remax.com.br/pt-br/imoveis/apartamento/venda/belo-horizonte/870251070-98": {
+      "titulo": "R$ 450.000",
+      "primeira_vez": "01/12/2026 15:18"
     }
   },
   "dual_imoveis": {},
@@ -5794,6 +5818,18 @@
     "https://www.pointimoveisbh.com.br/imovel/area-privativa-03-quartos-e-01-vaga-demarcada-coberta-bairro-cinquentenario/2165": {
       "titulo": "Área privativa | Cinquentenário - Belo Horizonte",
       "primeira_vez": "27/11/2026 07:17"
+    },
+    "https://www.pointimoveisbh.com.br/imovel/apartamento-03-quartos-e-vaga-no-bairro-betania/916": {
+      "titulo": "Apartamento | Betânia - Belo Horizonte",
+      "primeira_vez": "01/12/2026 15:18"
+    },
+    "https://www.pointimoveisbh.com.br/imovel/apartamento-a-venda-bairro-betania-03-quartos01-suite-banho-social-01-vaga/2172": {
+      "titulo": "Apartamento | Cinquentenário - Belo Horizonte",
+      "primeira_vez": "01/12/2026 15:18"
+    },
+    "https://www.pointimoveisbh.com.br/imovel/casa-03-quuartos-e-vaga-no-bairro-estrela-do-oriente/2024": {
+      "titulo": "Casa | Estrela do Oriente - Belo Horizonte",
+      "primeira_vez": "01/12/2026 15:18"
     }
   },
   "new_core": {
@@ -6141,27 +6177,31 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10140": {
       "titulo": "NOVO",
-      "primeira_vez": "30/11/2026 07:46"
+      "primeira_vez": "01/12/2026 15:18"
     },
     "https://www.imovelnet.imb.br/imovel/lindo-3-quartos-com-lazer-completo/8049": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "30/11/2026 07:46"
+      "primeira_vez": "01/12/2026 15:18"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-02-quartos-com-elavador/4496": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "01/12/2026 15:18"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/9024": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "30/11/2026 07:46"
+      "primeira_vez": "01/12/2026 15:18"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-150m2-3-quartos-espaco-gourmet/9673": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "30/11/2026 07:46"
+      "primeira_vez": "01/12/2026 15:18"
     },
     "https://www.imovelnet.imb.br/imovel/cobertura-com-excelente-custo-beneficio-no-bairro-buritis/4798": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "30/11/2026 07:46"
+      "primeira_vez": "01/12/2026 15:18"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-no-central-park-3-quartos-lazer-completo/9929": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "30/11/2026 07:46"
+      "primeira_vez": "01/12/2026 15:18"
     }
   },
   "a_mineira": {
@@ -6420,6 +6460,10 @@
     "https://www.amineiraimoveis.com.br/imovel/apartamento-a-venda-2-quartos-1-vaga-bairro-salgado-filho-bh-havai-belo-horizonte-mg/181079?compra": {
       "titulo": "2  1  50m²",
       "primeira_vez": "14/11/2026 05:17"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/apartamento-para-alugar-3-quartos-1-banheiro-1-vaga-bairro-betania-bh-betania-belo-horizonte-mg/181347?compra": {
+      "titulo": "3  1  58m²",
+      "primeira_vez": "01/12/2026 15:18"
     }
   }
 }
