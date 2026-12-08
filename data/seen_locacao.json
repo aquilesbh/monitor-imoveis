@@ -111,7 +111,7 @@
       "primeira_vez": "04/11/2026 07:16"
     },
     "https://www.inteligenciaimobiliariabh.com.br/imovel/apartamento-reformado-residencial-de-3-quartos-1-suite-para-aluguel-no-nova-cintra-belo-horizonte-mg/1413": {
-      "titulo": "NOVO",
+      "titulo": "‹",
       "primeira_vez": "07/11/2026 06:57"
     },
     "https://www.inteligenciaimobiliariabh.com.br/imovel/sala-comercial-para-aluguel-no-buritis-em-belo-horizonte/1415": {
@@ -141,6 +141,10 @@
     "https://www.inteligenciaimobiliariabh.com.br/imovel/galpao-exclusivo-para-aluguel-no-bairro-cinquentenario/1422": {
       "titulo": "NOVO",
       "primeira_vez": "05/12/2026 09:05"
+    },
+    "https://www.inteligenciaimobiliariabh.com.br/imovel/flat-mobiliado-para-locacao-no-estoril-belo-horizonte-mg/1424": {
+      "titulo": "NOVO",
+      "primeira_vez": "08/12/2026 11:42"
     }
   },
   "bihain": {
@@ -920,7 +924,7 @@
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.maltaimoveis.com.br/imovel/apartamento-com-lazer-completo-no-bairro-palmeiras/12295": {
-      "titulo": "‹",
+      "titulo": "< < < <",
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.maltaimoveis.com.br/imovel/andar-corrido-para-aluguel-no-palmeiras/12892": {
@@ -2106,23 +2110,31 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "07/12/2026 09:54"
+      "primeira_vez": "08/12/2026 11:42"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "07/12/2026 09:54"
+      "primeira_vez": "08/12/2026 11:42"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "07/12/2026 09:54"
+      "primeira_vez": "08/12/2026 11:42"
     },
     "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "07/12/2026 09:54"
+      "primeira_vez": "08/12/2026 11:42"
+    },
+    "https://www.imovelnet.imb.br/imovel/casa-com-04-quartos-quintal-amplo-e-05-vagas-no-bairro-betania/10436": {
+      "titulo": "NOVO",
+      "primeira_vez": "08/12/2026 11:42"
     },
     "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "07/12/2026 09:54"
+      "primeira_vez": "08/12/2026 11:42"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-vista-definitiva-e-2-vagas-no-havai/10435": {
+      "titulo": "NOVO",
+      "primeira_vez": "08/12/2026 11:42"
     }
   },
   "a_mineira": {
