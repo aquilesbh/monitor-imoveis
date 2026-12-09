@@ -227,6 +227,10 @@
     "https://www.bihainimoveis.com.br/imovel/casa-belo-horizonte-3-quartos-92-m/CA0645-BIHA?from=rent": {
       "titulo": "CA0645-BIHA",
       "primeira_vez": "01/12/2026 17:30"
+    },
+    "https://www.bihainimoveis.com.br/imovel/apartamento-belo-horizonte-2-quartos-50-m/AP9752-BIHA?from=rent": {
+      "titulo": "AP9752-BIHA",
+      "primeira_vez": "09/12/2026 13:04"
     }
   },
   "palmeiras": {},
@@ -974,6 +978,10 @@
     "https://www.maltaimoveis.com.br/imovel/apartamento-com-lazer-completo-para-alugar-no-palmeiras/14250": {
       "titulo": "NOVO",
       "primeira_vez": "24/11/2026 10:57"
+    },
+    "https://www.maltaimoveis.com.br/imovel/apartamento-para-locacao-no-bairro-palmeiras-belo-horizonte-mg/14319": {
+      "titulo": "NOVO",
+      "primeira_vez": "09/12/2026 13:04"
     }
   },
   "remax": {
@@ -1578,7 +1586,7 @@
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/1600-rua-senhora-do-porto/870251062-217": {
-      "titulo": "R$ 2.900 Mensal",
+      "titulo": "R$ 2.700 Mensal",
       "primeira_vez": "28/11/2026 08:42"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/430-rua-dois-mil-duzentos-e-vinte-e-sete/870701005-133": {
@@ -1592,6 +1600,10 @@
     "https://www.remax.com.br/pt-br/imoveis/casa/alugar/belo-horizonte/200-rua-chico-rei/870701002-135": {
       "titulo": "R$ 5.000 Mensal",
       "primeira_vez": "05/12/2026 09:05"
+    },
+    "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/156-rua-emidio-beruto-rua-do-banco-sicoob/870701001-60": {
+      "titulo": "R$ 4.500 Mensal",
+      "primeira_vez": "09/12/2026 13:04"
     }
   },
   "dual_imoveis": {},
@@ -2108,33 +2120,33 @@
       "titulo": "NOVO",
       "primeira_vez": "04/12/2026 01:49"
     },
-    "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "08/12/2026 11:42"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "08/12/2026 11:42"
-    },
-    "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "08/12/2026 11:42"
-    },
-    "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "08/12/2026 11:42"
-    },
     "https://www.imovelnet.imb.br/imovel/casa-com-04-quartos-quintal-amplo-e-05-vagas-no-bairro-betania/10436": {
       "titulo": "NOVO",
-      "primeira_vez": "08/12/2026 11:42"
-    },
-    "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
-      "titulo": "arrow_back_ios",
       "primeira_vez": "08/12/2026 11:42"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-vista-definitiva-e-2-vagas-no-havai/10435": {
       "titulo": "NOVO",
       "primeira_vez": "08/12/2026 11:42"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "09/12/2026 13:04"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "09/12/2026 13:04"
+    },
+    "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "09/12/2026 13:04"
+    },
+    "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "09/12/2026 13:04"
+    },
+    "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "09/12/2026 13:04"
     }
   },
   "a_mineira": {
