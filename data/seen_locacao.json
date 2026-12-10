@@ -231,6 +231,10 @@
     "https://www.bihainimoveis.com.br/imovel/apartamento-belo-horizonte-2-quartos-50-m/AP9752-BIHA?from=rent": {
       "titulo": "AP9752-BIHA",
       "primeira_vez": "09/12/2026 13:04"
+    },
+    "https://www.bihainimoveis.com.br/imovel/apartamento-belo-horizonte-3-quartos-70-m/AP9753-BIHA?from=rent": {
+      "titulo": "AP9753-BIHA",
+      "primeira_vez": "10/12/2026 15:17"
     }
   },
   "palmeiras": {},
@@ -328,7 +332,7 @@
       "primeira_vez": "04/11/2026 07:16"
     },
     "https://www.grimoveis.com.br/imovel/apartamento-para-alugar-palmeiras-belo-horizonte-mg/70641": {
-      "titulo": "NOVO",
+      "titulo": "< < < <",
       "primeira_vez": "10/11/2026 08:04"
     },
     "https://www.grimoveis.com.br/imovel/apartamento-para-alugar-estrela-dalva-belo-horizonte-mg/67839": {
@@ -924,7 +928,7 @@
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.maltaimoveis.com.br/imovel/loja-exclusiva-para-aluguel-no-bairro-havai-belo-horizonte/14222": {
-      "titulo": "NOVO",
+      "titulo": "‹",
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.maltaimoveis.com.br/imovel/apartamento-com-lazer-completo-no-bairro-palmeiras/12295": {
@@ -2128,25 +2132,33 @@
       "titulo": "NOVO",
       "primeira_vez": "08/12/2026 11:42"
     },
+    "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-vista-para-o-por-do-sol-e-lazer-completo-no-palmeiras/10464": {
+      "titulo": "NOVO",
+      "primeira_vez": "10/12/2026 15:17"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/4562": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "10/12/2026 15:17"
+    },
     "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "09/12/2026 13:04"
+      "primeira_vez": "10/12/2026 15:17"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "09/12/2026 13:04"
+      "primeira_vez": "10/12/2026 15:17"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "09/12/2026 13:04"
+      "primeira_vez": "10/12/2026 15:17"
     },
     "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "09/12/2026 13:04"
+      "primeira_vez": "10/12/2026 15:17"
     },
     "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "09/12/2026 13:04"
+      "primeira_vez": "10/12/2026 15:17"
     }
   },
   "a_mineira": {
