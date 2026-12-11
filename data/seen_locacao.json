@@ -358,6 +358,14 @@
     "https://www.grimoveis.com.br/imovel/apartamento-para-alugar-palmeiras-belo-horizonte-mg/70783": {
       "titulo": "NOVO",
       "primeira_vez": "01/12/2026 17:30"
+    },
+    "https://www.grimoveis.com.br/imovel/casa-para-alugar-havai-belo-horizonte-mg/70834": {
+      "titulo": "NOVO",
+      "primeira_vez": "11/12/2026 16:30"
+    },
+    "https://www.grimoveis.com.br/imovel/apartamento-para-alugar-palmeiras-belo-horizonte-mg/70842": {
+      "titulo": "NOVO",
+      "primeira_vez": "11/12/2026 16:30"
     }
   },
   "sensale": {
@@ -844,7 +852,7 @@
       "primeira_vez": "05/10/2026 15:23"
     },
     "https://www.maltaimoveis.com.br/imovel/loja-para-alugar-no-bairro-havai/11981": {
-      "titulo": "< < < <",
+      "titulo": "‹",
       "primeira_vez": "09/10/2026 06:49"
     },
     "https://www.maltaimoveis.com.br/imovel/apartamento-para-alugar-no-bairro-palmeiras-de-2-quartos-2-vagas/14123": {
@@ -1590,7 +1598,7 @@
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/1600-rua-senhora-do-porto/870251062-217": {
-      "titulo": "R$ 2.700 Mensal",
+      "titulo": "R$ 2.500 Mensal",
       "primeira_vez": "28/11/2026 08:42"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/430-rua-dois-mil-duzentos-e-vinte-e-sete/870701005-133": {
@@ -2105,7 +2113,7 @@
       "primeira_vez": "06/11/2026 07:57"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-com-2-quartos-para-alugar-bairro-palmeiras-belo-horizonte-mg/10154": {
-      "titulo": "NOVO",
+      "titulo": "TEM PROPOSTA",
       "primeira_vez": "14/11/2026 07:24"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-para-locacao-no-bairro-palmeiras-belo-horizonte/10047": {
@@ -2138,27 +2146,27 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/4562": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 15:17"
+      "primeira_vez": "11/12/2026 16:30"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 15:17"
+      "primeira_vez": "11/12/2026 16:30"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 15:17"
+      "primeira_vez": "11/12/2026 16:30"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 15:17"
+      "primeira_vez": "11/12/2026 16:30"
     },
     "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 15:17"
+      "primeira_vez": "11/12/2026 16:30"
     },
     "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 15:17"
+      "primeira_vez": "11/12/2026 16:30"
     }
   },
   "a_mineira": {
@@ -2213,6 +2221,10 @@
     "https://www.amineiraimoveis.com.br/imovel/apartamento-para-alugar-3-quartos-com-1-suite-1-vaga-bairro-betania-bh-betania-belo-horizonte-mg/181082": {
       "titulo": "3  65m²",
       "primeira_vez": "04/12/2026 01:49"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/galpao-para-alugar-300m-com-sala-e-cozinha-bairro-betania-bh-betania-belo-horizonte-mg/181552": {
+      "titulo": "3  300m²",
+      "primeira_vez": "11/12/2026 16:30"
     }
   }
 }

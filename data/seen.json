@@ -6288,6 +6288,10 @@
     "https://www.remax.com.br/pt-br/imoveis/apartamento/venda/belo-horizonte/supermercado-bh/870251013-191": {
       "titulo": "R$ 776.000",
       "primeira_vez": "03/12/2026 23:40"
+    },
+    "https://www.remax.com.br/pt-br/imoveis/casa/venda/belo-horizonte/366-rua-jose-gualberto/870701004-112": {
+      "titulo": "R$ 460.000",
+      "primeira_vez": "11/12/2026 14:20"
     }
   },
   "dual_imoveis": {},
@@ -7776,7 +7780,7 @@
       "primeira_vez": "08/11/2026 05:16"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-a-venda-3-quartos-1-suite-2-vagas-salgado-filho-belo-horizonte-mg/10132": {
-      "titulo": "NOVO",
+      "titulo": "arrow_back_ios",
       "primeira_vez": "11/11/2026 05:37"
     },
     "https://www.imovelnet.imb.br/imovel/casa-a-venda-3-quartos-1-suite-4-vagas-palmeiras-belo-horizonte-mg/10141": {
@@ -7809,35 +7813,39 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-moderno-de-2-quartos-com-1-suite-e-lazer-completo/9475": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 13:07"
+      "primeira_vez": "11/12/2026 14:20"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/9024": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 13:07"
+      "primeira_vez": "11/12/2026 14:20"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10140": {
       "titulo": "NOVO",
-      "primeira_vez": "10/12/2026 13:07"
-    },
-    "https://www.imovelnet.imb.br/imovel/lindo-3-quartos-com-lazer-completo/8049": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 13:07"
+      "primeira_vez": "11/12/2026 14:20"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-02-quartos-com-elavador/4496": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 13:07"
+      "primeira_vez": "11/12/2026 14:20"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-a-venda-no-bairro-havai-6145-m-3-quartos-1-vaga/10393": {
+      "titulo": "NOVO",
+      "primeira_vez": "11/12/2026 14:20"
+    },
+    "https://www.imovelnet.imb.br/imovel/lindo-3-quartos-com-lazer-completo/8049": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "11/12/2026 14:20"
     },
     "https://www.imovelnet.imb.br/imovel/cobertura-com-excelente-custo-beneficio-no-bairro-buritis/4798": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 13:07"
+      "primeira_vez": "11/12/2026 14:20"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-150m2-3-quartos-espaco-gourmet/9673": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 13:07"
+      "primeira_vez": "11/12/2026 14:20"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-no-central-park-3-quartos-lazer-completo/9929": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "10/12/2026 13:07"
+      "primeira_vez": "11/12/2026 14:20"
     }
   },
   "a_mineira": {
@@ -8108,6 +8116,10 @@
     "https://www.amineiraimoveis.com.br/imovel/apartamento-para-alugar-3-quartos-com-1-suite-1-vaga-bairro-betania-bh-betania-belo-horizonte-mg/181082?compra": {
       "titulo": "3  65m²",
       "primeira_vez": "03/12/2026 23:40"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/apartamento-a-venda-3-quartos-1-banheiro-1-vaga-bairro-betania-bh-betania-belo-horizonte-mg/181347?compra": {
+      "titulo": "3  1  58m²",
+      "primeira_vez": "11/12/2026 14:20"
     }
   }
 }
