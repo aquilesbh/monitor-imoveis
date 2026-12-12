@@ -35,6 +35,10 @@
     "https://www.paulotavaresimoveis.com.br/imovel/loja-para-locacao-em-belo-horizonte-mg-no-bairro-havai/466": {
       "titulo": "Loja | Havaí - Belo Horizonte",
       "primeira_vez": "14/11/2026 07:24"
+    },
+    "https://www.paulotavaresimoveis.com.br/imovel/apartamento-3-quartos-para-locacao-em-belo-horizonte-mg-no-bairro-palmeiras/505": {
+      "titulo": "Apartamento | Palmeiras - Belo Horizonte",
+      "primeira_vez": "12/12/2026 15:19"
     }
   },
   "inteligencia_bh": {
@@ -940,7 +944,7 @@
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.maltaimoveis.com.br/imovel/apartamento-com-lazer-completo-no-bairro-palmeiras/12295": {
-      "titulo": "< < < <",
+      "titulo": "‹",
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.maltaimoveis.com.br/imovel/andar-corrido-para-aluguel-no-palmeiras/12892": {
@@ -1616,6 +1620,10 @@
     "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/156-rua-emidio-beruto-rua-do-banco-sicoob/870701001-60": {
       "titulo": "R$ 4.500 Mensal",
       "primeira_vez": "09/12/2026 13:04"
+    },
+    "https://www.remax.com.br/pt-br/imoveis/apartamento/alugar/belo-horizonte/844-rua-julio-de-castilho/870701036-29": {
+      "titulo": "R$ 2.000 Mensal",
+      "primeira_vez": "12/12/2026 15:19"
     }
   },
   "dual_imoveis": {},
@@ -2146,27 +2154,27 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/4562": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "11/12/2026 16:30"
+      "primeira_vez": "12/12/2026 15:19"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "11/12/2026 16:30"
+      "primeira_vez": "12/12/2026 15:19"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "11/12/2026 16:30"
+      "primeira_vez": "12/12/2026 15:19"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "11/12/2026 16:30"
+      "primeira_vez": "12/12/2026 15:19"
     },
     "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "11/12/2026 16:30"
+      "primeira_vez": "12/12/2026 15:19"
     },
     "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "11/12/2026 16:30"
+      "primeira_vez": "12/12/2026 15:19"
     }
   },
   "a_mineira": {
@@ -2225,6 +2233,10 @@
     "https://www.amineiraimoveis.com.br/imovel/galpao-para-alugar-300m-com-sala-e-cozinha-bairro-betania-bh-betania-belo-horizonte-mg/181552": {
       "titulo": "3  300m²",
       "primeira_vez": "11/12/2026 16:30"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/loja-para-alugar-30m-no-bairro-havai-bh-havai-belo-horizonte-mg/181565": {
+      "titulo": "1  28m²",
+      "primeira_vez": "12/12/2026 15:19"
     }
   }
 }
