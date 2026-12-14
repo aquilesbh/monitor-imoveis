@@ -239,6 +239,10 @@
     "https://www.bihainimoveis.com.br/imovel/apartamento-belo-horizonte-3-quartos-70-m/AP9753-BIHA?from=rent": {
       "titulo": "AP9753-BIHA",
       "primeira_vez": "10/12/2026 15:17"
+    },
+    "https://www.bihainimoveis.com.br/imovel/apartamento-belo-horizonte-3-quartos-65-m/AP9730-BIHA?from=rent": {
+      "titulo": "AP9730-BIHA",
+      "primeira_vez": "14/12/2026 15:44"
     }
   },
   "palmeiras": {},
@@ -370,6 +374,10 @@
     "https://www.grimoveis.com.br/imovel/apartamento-para-alugar-palmeiras-belo-horizonte-mg/70842": {
       "titulo": "NOVO",
       "primeira_vez": "11/12/2026 16:30"
+    },
+    "https://www.grimoveis.com.br/imovel/apartamento-para-alugar-havai-belo-horizonte-mg/70846": {
+      "titulo": "NOVO",
+      "primeira_vez": "14/12/2026 15:44"
     }
   },
   "sensale": {
@@ -2133,7 +2141,7 @@
       "primeira_vez": "18/11/2026 08:40"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-com-suite-mobiliado-e-equipado-no-palmeiras-proximo-ao-buritis/10332": {
-      "titulo": "NOVO",
+      "titulo": "TEM PROPOSTA",
       "primeira_vez": "25/11/2026 09:45"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-para-aluguel-2-quartos-1-vaga-palmeiras-belo-horizonte-mg/10404": {
@@ -2154,27 +2162,27 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/4562": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "13/12/2026 14:22"
+      "primeira_vez": "14/12/2026 15:44"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "13/12/2026 14:22"
+      "primeira_vez": "14/12/2026 15:44"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "13/12/2026 14:22"
+      "primeira_vez": "14/12/2026 15:44"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "13/12/2026 14:22"
+      "primeira_vez": "14/12/2026 15:44"
     },
     "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "13/12/2026 14:22"
+      "primeira_vez": "14/12/2026 15:44"
     },
     "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "13/12/2026 14:22"
+      "primeira_vez": "14/12/2026 15:44"
     }
   },
   "a_mineira": {
@@ -2237,6 +2245,10 @@
     "https://www.amineiraimoveis.com.br/imovel/loja-para-alugar-30m-no-bairro-havai-bh-havai-belo-horizonte-mg/181565": {
       "titulo": "1  28m²",
       "primeira_vez": "12/12/2026 15:19"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/loja-para-alugar-27m-banheiro-bairro-havai-bh-havai-belo-horizonte-mg/181579": {
+      "titulo": "1  1  27m²",
+      "primeira_vez": "14/12/2026 15:44"
     }
   }
 }
