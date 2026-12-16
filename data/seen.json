@@ -791,6 +791,14 @@
     "https://www.bihainimoveis.com.br/imovel/terreno-belo-horizonte-2-140-m/TE0144-BIHA?from=sale": {
       "titulo": "TE0144-BIHA",
       "primeira_vez": "10/12/2026 13:07"
+    },
+    "https://www.bihainimoveis.com.br/imovel/apartamento-belo-horizonte-1-quarto-55-m/AP9765-BIHA?from=sale": {
+      "titulo": "AP9765-BIHA",
+      "primeira_vez": "15/12/2026 17:58"
+    },
+    "https://www.bihainimoveis.com.br/imovel/apartamento-belo-horizonte-2-quartos-48-m/AP9763-BIHA?from=sale": {
+      "titulo": "AP9763-BIHA",
+      "primeira_vez": "15/12/2026 17:58"
     }
   },
   "palmeiras": {},
@@ -8265,35 +8273,39 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-moderno-de-2-quartos-com-1-suite-e-lazer-completo/9475": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "14/12/2026 13:34"
+      "primeira_vez": "15/12/2026 17:58"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/9024": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "14/12/2026 13:34"
+      "primeira_vez": "15/12/2026 17:58"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10140": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "14/12/2026 13:34"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-02-quartos-com-elavador/4496": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "14/12/2026 13:34"
+      "primeira_vez": "15/12/2026 17:58"
     },
     "https://www.imovelnet.imb.br/imovel/lindo-3-quartos-com-lazer-completo/8049": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "14/12/2026 13:34"
+      "primeira_vez": "15/12/2026 17:58"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-02-quartos-com-elavador/4496": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "15/12/2026 17:58"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-a-venda-3-quartos-2-vagas-no-aqua-clube-residencial-na-regiao-do-buritis/10493": {
+      "titulo": "NOVO",
+      "primeira_vez": "15/12/2026 17:58"
     },
     "https://www.imovelnet.imb.br/imovel/cobertura-com-excelente-custo-beneficio-no-bairro-buritis/4798": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "14/12/2026 13:34"
+      "primeira_vez": "15/12/2026 17:58"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-150m2-3-quartos-espaco-gourmet/9673": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "14/12/2026 13:34"
+      "primeira_vez": "15/12/2026 17:58"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-no-central-park-3-quartos-lazer-completo/9929": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "14/12/2026 13:34"
+      "primeira_vez": "15/12/2026 17:58"
     }
   },
   "a_mineira": {
@@ -8572,6 +8584,26 @@
     "https://www.amineiraimoveis.com.br/imovel/cobertura-a-venda-4-quartos-com-1-suite-160m-bairro-havai-bh-havai-belo-horizonte-mg/181562?compra": {
       "titulo": "4  1  160m²",
       "primeira_vez": "12/12/2026 13:14"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/apartamento-a-venda-3-quartos-1-vaga-rotativa-iptu-isento-b-estrela-dalva-estrela-dalva-belo-horizonte-mg/181592?compra": {
+      "titulo": "2  1  54m²",
+      "primeira_vez": "15/12/2026 17:58"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/casa-a-venda-3-quartos-com-1-suite-3-vagas-de-garagem-bairro-havai-bh-havai-belo-horizonte-mg/181637?compra": {
+      "titulo": "3  3  200m²",
+      "primeira_vez": "15/12/2026 17:58"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/casa-a-venda-3-quartos-1-suite-espaco-gourmet-bairro-havai-bh-havai-belo-horizonte-mg/181636?compra": {
+      "titulo": "3  3  360m²",
+      "primeira_vez": "15/12/2026 17:58"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/apartamento-a-venda-3-quartos-sendo-1-suite-2vagas-elevador-70mt-bh-havai-belo-horizonte-mg/174196?compra": {
+      "titulo": "3  2  79m²",
+      "primeira_vez": "15/12/2026 17:58"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/apartamento-a-venda-2-qtos-sendo-1-suite-varanda-e-area-servico-bairro-palmeiras-palmeiras-belo-horizonte-mg/181587?compra": {
+      "titulo": "2  2  60m²",
+      "primeira_vez": "15/12/2026 17:58"
     }
   }
 }
