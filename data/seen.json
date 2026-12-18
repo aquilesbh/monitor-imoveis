@@ -2072,6 +2072,10 @@
     "https://www.genesisimoveis.com.br/imovel/vende-se-cobertura-bairro-betania-bh-mg-r88000000/5443": {
       "titulo": "Cobertura | Betânia - Belo Horizonte",
       "primeira_vez": "17/12/2026 04:54"
+    },
+    "https://www.genesisimoveis.com.br/imovel/vende-se-area-privativa-03-quartos-bairro-havai-bh-mg-r75000000/7185": {
+      "titulo": "Área privativa | Havai - Belo Horizonte",
+      "primeira_vez": "18/12/2026 04:29"
     }
   },
   "vpr": {
@@ -4726,7 +4730,7 @@
       "primeira_vez": "24/11/2026 08:47"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/venda/belo-horizonte/1080-senhora-do-porto-escola-municipal-mestre-ataide/870241081-129": {
-      "titulo": "R$ 499.000",
+      "titulo": "R$ 470.000",
       "primeira_vez": "24/11/2026 08:47"
     },
     "https://www.remax.com.br/pt-br/imoveis/cobertura/venda/belo-horizonte/309-rua-maria-beatriz/870701004-110": {
@@ -6768,6 +6772,10 @@
     "https://www.remax.com.br/pt-br/imoveis/terreno/venda/belo-horizonte/40-rua-lirio-montanhes/870701013-57": {
       "titulo": "R$ 450.000",
       "primeira_vez": "16/12/2026 09:58"
+    },
+    "https://www.remax.com.br/pt-br/imoveis/casa/venda/belo-horizonte/175-rua-azaleia-branca-esquina-com-rua-zinia/870351012-256": {
+      "titulo": "R$ 1.050.000",
+      "primeira_vez": "18/12/2026 04:29"
     }
   },
   "dual_imoveis": {},
@@ -7938,6 +7946,14 @@
     "https://www.pointimoveisbh.com.br/imovel/apartamento-02-quartos-e-01-vaga-bairro-betania/2179": {
       "titulo": "Apartamento | Estrela do Oriente - Belo Horizonte",
       "primeira_vez": "08/12/2026 09:33"
+    },
+    "https://www.pointimoveisbh.com.br/imovel/casa-04-quartos-e-03-vagas-bairro-betania/2188": {
+      "titulo": "Casa | Betânia - Belo Horizonte",
+      "primeira_vez": "18/12/2026 04:29"
+    },
+    "https://www.pointimoveisbh.com.br/imovel/cobertura-com-2-quartos-a-venda-110m-palmeiras/2187": {
+      "titulo": "Cobertura | Palmeiras - Belo Horizonte",
+      "primeira_vez": "18/12/2026 04:29"
     }
   },
   "new_core": {
@@ -8293,39 +8309,39 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-moderno-de-2-quartos-com-1-suite-e-lazer-completo/9475": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "17/12/2026 04:54"
+      "primeira_vez": "18/12/2026 04:29"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/9024": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "17/12/2026 04:54"
+      "primeira_vez": "18/12/2026 04:29"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10140": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "17/12/2026 04:54"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-a-venda-3-quartos-2-vagas-no-aqua-clube-residencial-na-regiao-do-buritis/10493": {
-      "titulo": "NOVO",
-      "primeira_vez": "17/12/2026 04:54"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-02-quartos-com-elavador/4496": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "17/12/2026 04:54"
+      "primeira_vez": "18/12/2026 04:29"
     },
     "https://www.imovelnet.imb.br/imovel/lindo-3-quartos-com-lazer-completo/8049": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "17/12/2026 04:54"
+      "primeira_vez": "18/12/2026 04:29"
     },
     "https://www.imovelnet.imb.br/imovel/cobertura-com-excelente-custo-beneficio-no-bairro-buritis/4798": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "17/12/2026 04:54"
+      "primeira_vez": "18/12/2026 04:29"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-a-venda-3-quartos-2-vagas-no-aqua-clube-residencial-na-regiao-do-buritis/10493": {
+      "titulo": "NOVO",
+      "primeira_vez": "18/12/2026 04:29"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-150m2-3-quartos-espaco-gourmet/9673": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "17/12/2026 04:54"
+      "primeira_vez": "18/12/2026 04:29"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-no-central-park-3-quartos-lazer-completo/9929": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "17/12/2026 04:54"
+      "primeira_vez": "18/12/2026 04:29"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-02-quartos-com-elavador/4496": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "18/12/2026 04:29"
     }
   },
   "a_mineira": {
