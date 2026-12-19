@@ -153,6 +153,10 @@
     "https://www.inteligenciaimobiliariabh.com.br/imovel/apartamento-de-2-quartos-no-camargos-condominio-com-lazer-e-portaria-24h/1426": {
       "titulo": "NOVO",
       "primeira_vez": "17/12/2026 06:58"
+    },
+    "https://www.inteligenciaimobiliariabh.com.br/imovel/apartamento-3-quartos-com-suite-para-alugar-central-park/1412": {
+      "titulo": "‹",
+      "primeira_vez": "19/12/2026 06:16"
     }
   },
   "bihain": {
@@ -642,6 +646,10 @@
     "https://www.vprimoveis.com.br/apartamento-para-aluguel-2-quartos-1-suite-1-vaga-palmeiras-belo-horizontemg/14062": {
       "titulo": "Apartamento para alugar em Palmeiras de 47,70m2",
       "primeira_vez": "18/12/2026 06:31"
+    },
+    "https://www.vprimoveis.com.br/apartamento-para-aluguel-2-quartos-1-vaga-palmeiras-belo-horizontemg/9277": {
+      "titulo": "Apartamento para alugar em Palmeiras de 47m2",
+      "primeira_vez": "19/12/2026 06:16"
     }
   },
   "gade": {
@@ -1016,7 +1024,7 @@
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.maltaimoveis.com.br/imovel/apartamento-com-lazer-completo-para-alugar-no-palmeiras/14250": {
-      "titulo": "NOVO",
+      "titulo": "‹",
       "primeira_vez": "24/11/2026 10:57"
     },
     "https://www.maltaimoveis.com.br/imovel/apartamento-para-locacao-no-bairro-palmeiras-belo-horizonte-mg/14319": {
@@ -1664,6 +1672,10 @@
     "https://www.remax.com.br/pt-br/imoveis/loja/alugar/belo-horizonte/870701036-31": {
       "titulo": "R$ 1.900 Mensal",
       "primeira_vez": "17/12/2026 06:58"
+    },
+    "https://www.remax.com.br/pt-br/imoveis/loja/alugar/belo-horizonte/870701036-32": {
+      "titulo": "R$ 4.000 Mensal",
+      "primeira_vez": "19/12/2026 06:16"
     }
   },
   "dual_imoveis": {},
@@ -2141,7 +2153,7 @@
       "primeira_vez": "07/10/2026 06:38"
     },
     "https://www.imovelnet.imb.br/imovel/alugue-no-havai-duplex-com-2-quartos-armarios-e-vaga-coberta/9902": {
-      "titulo": "arrow_back_ios",
+      "titulo": "TEM PROPOSTA",
       "primeira_vez": "07/10/2026 06:38"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-75-m-para-aluguel-no-bairro-havai/9769": {
@@ -2192,31 +2204,7 @@
       "titulo": "NOVO",
       "primeira_vez": "10/12/2026 15:17"
     },
-    "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "18/12/2026 06:31"
-    },
     "https://www.imovelnet.imb.br/imovel/apartamento-para-aluguel-com-2-quartos-sol-da-manha-e-lazer-completo-no-palmeiras/10538": {
-      "titulo": "NOVO",
-      "primeira_vez": "18/12/2026 06:31"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/4562": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "18/12/2026 06:31"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "18/12/2026 06:31"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "18/12/2026 06:31"
-    },
-    "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "18/12/2026 06:31"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-mobiliado-para-aluguel-com-2-quartos-e-1-vaga-no-parque-sao-jose/10541": {
       "titulo": "NOVO",
       "primeira_vez": "18/12/2026 06:31"
     },
@@ -2224,9 +2212,33 @@
       "titulo": "NOVO",
       "primeira_vez": "18/12/2026 06:31"
     },
+    "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "19/12/2026 06:16"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/4562": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "19/12/2026 06:16"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "19/12/2026 06:16"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "19/12/2026 06:16"
+    },
+    "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "19/12/2026 06:16"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-mobiliado-para-aluguel-com-2-quartos-e-1-vaga-no-parque-sao-jose/10541": {
+      "titulo": "NOVO",
+      "primeira_vez": "19/12/2026 06:16"
+    },
     "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "18/12/2026 06:31"
+      "primeira_vez": "19/12/2026 06:16"
     }
   },
   "a_mineira": {
