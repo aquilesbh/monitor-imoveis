@@ -803,6 +803,10 @@
     "https://www.bihainimoveis.com.br/imovel/apartamento-belo-horizonte-2-quartos-48-m/AP9763-BIHA?from=sale": {
       "titulo": "AP9763-BIHA",
       "primeira_vez": "15/12/2026 17:58"
+    },
+    "https://www.bihainimoveis.com.br/imovel/apartamento-belo-horizonte-2-quartos-47-m/AP9769-BIHA?from=sale": {
+      "titulo": "AP9769-BIHA",
+      "primeira_vez": "22/12/2026 05:09"
     }
   },
   "palmeiras": {},
@@ -2714,7 +2718,7 @@
       "primeira_vez": "08/10/2026 05:09"
     },
     "https://gadeimoveis.com.br/imovel/cobertura-palmeiras-belo-horizonte-mg-2-quartos-110m2-3748": {
-      "titulo": "Cód: 3748",
+      "titulo": "3748",
       "primeira_vez": "08/10/2026 05:09"
     },
     "https://gadeimoveis.com.br/imovel/terreno-parque-sao-jose-belo-horizonte-mg-3751": {
@@ -2904,6 +2908,14 @@
     "https://gadeimoveis.com.br/imovel/apartamento-salgado-filho-belo-horizonte-mg-2-quartos-69m2-3864": {
       "titulo": "3864",
       "primeira_vez": "16/12/2026 09:58"
+    },
+    "https://gadeimoveis.com.br/imovel/apartamento-cinquentenario-belo-horizonte-mg-2-quartos-3866": {
+      "titulo": "3866",
+      "primeira_vez": "22/12/2026 05:09"
+    },
+    "https://gadeimoveis.com.br/imovel/apartamento-havai-belo-horizonte-mg-3-quartos-3865": {
+      "titulo": "3865",
+      "primeira_vez": "22/12/2026 05:09"
     }
   },
   "malta": {
@@ -2958,7 +2970,7 @@
       "primeira_vez": "14/08/2026 14:20"
     },
     "https://www.remax.com.br/pt-br/imoveis/cobertura/venda/belo-horizonte/870701005-71": {
-      "titulo": "R$ 510.000",
+      "titulo": "R$ 500.000",
       "primeira_vez": "14/08/2026 14:20"
     },
     "https://www.remax.com.br/pt-br/imoveis/apartamento/venda/belo-horizonte/870701002-68": {
@@ -6780,6 +6792,10 @@
     "https://www.remax.com.br/pt-br/imoveis/casa/venda/belo-horizonte/175-rua-azaleia-branca-esquina-com-rua-zinia/870351012-256": {
       "titulo": "R$ 1.050.000",
       "primeira_vez": "18/12/2026 04:29"
+    },
+    "https://www.remax.com.br/pt-br/imoveis/apartamento/venda/belo-horizonte/870251070-101": {
+      "titulo": "R$ 560.000",
+      "primeira_vez": "22/12/2026 05:09"
     }
   },
   "dual_imoveis": {},
@@ -8316,7 +8332,7 @@
       "primeira_vez": "02/12/2026 20:32"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-a-venda-no-bairro-havai-6145-m-3-quartos-1-vaga/10393": {
-      "titulo": "NOVO",
+      "titulo": "TEM PROPOSTA",
       "primeira_vez": "11/12/2026 14:20"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-a-venda-3-quartos-1-suite-2-vagas-betania-belo-horizonte-mg/8017": {
@@ -8329,39 +8345,43 @@
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-moderno-de-2-quartos-com-1-suite-e-lazer-completo/9475": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "21/12/2026 05:03"
+      "primeira_vez": "22/12/2026 05:09"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/9024": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "21/12/2026 05:03"
+      "primeira_vez": "22/12/2026 05:09"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10140": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "21/12/2026 05:03"
+      "primeira_vez": "22/12/2026 05:09"
     },
     "https://www.imovelnet.imb.br/imovel/lindo-3-quartos-com-lazer-completo/8049": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "21/12/2026 05:03"
+      "primeira_vez": "22/12/2026 05:09"
+    },
+    "https://www.imovelnet.imb.br/imovel/area-privativa-nova-2-quartos-1-banheiro-1-vaga-de-garagem-no-bairro-havai/10560": {
+      "titulo": "NOVO",
+      "primeira_vez": "22/12/2026 05:09"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-a-venda-3-quartos-2-vagas-no-aqua-clube-residencial-na-regiao-do-buritis/10493": {
       "titulo": "NOVO",
-      "primeira_vez": "21/12/2026 05:03"
+      "primeira_vez": "22/12/2026 05:09"
     },
     "https://www.imovelnet.imb.br/imovel/cobertura-com-excelente-custo-beneficio-no-bairro-buritis/4798": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "21/12/2026 05:03"
+      "primeira_vez": "22/12/2026 05:09"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-150m2-3-quartos-espaco-gourmet/9673": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "21/12/2026 05:03"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-02-quartos-com-elavador/4496": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "21/12/2026 05:03"
+      "primeira_vez": "22/12/2026 05:09"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-no-central-park-3-quartos-lazer-completo/9929": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "21/12/2026 05:03"
+      "primeira_vez": "22/12/2026 05:09"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-02-quartos-com-elavador/4496": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "22/12/2026 05:09"
     }
   },
   "a_mineira": {
