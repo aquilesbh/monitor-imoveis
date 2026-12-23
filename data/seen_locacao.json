@@ -828,6 +828,14 @@
     "https://gadeimoveis.com.br/imovel/apartamento-cinquentenario-belo-horizonte-mg-2-quartos-3867": {
       "titulo": "3867",
       "primeira_vez": "22/12/2026 07:14"
+    },
+    "https://gadeimoveis.com.br/imovel/loja-havai-belo-horizonte-mg-3568": {
+      "titulo": "3568",
+      "primeira_vez": "23/12/2026 07:12"
+    },
+    "https://gadeimoveis.com.br/imovel/loja-havai-belo-horizonte-mg-3570": {
+      "titulo": "3570",
+      "primeira_vez": "23/12/2026 07:12"
     }
   },
   "malta": {
@@ -2224,33 +2232,41 @@
       "titulo": "NOVO",
       "primeira_vez": "18/12/2026 06:31"
     },
+    "https://www.imovelnet.imb.br/imovel/apartamento-de-2-quartos-com-lazer-completo-e-vaga-de-garagem/10592": {
+      "titulo": "NOVO",
+      "primeira_vez": "23/12/2026 07:12"
+    },
     "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/4562": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "22/12/2026 07:14"
+      "primeira_vez": "23/12/2026 07:12"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-residencial-com-7096m-01-quarto-e-lazer-completo/10077": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "22/12/2026 07:14"
+      "primeira_vez": "23/12/2026 07:12"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-3-quartos-com-suite-2-vagas-e-lazer-completo/9940": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "22/12/2026 07:14"
+      "primeira_vez": "23/12/2026 07:12"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10057": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "22/12/2026 07:14"
-    },
-    "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "22/12/2026 07:14"
+      "primeira_vez": "23/12/2026 07:12"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-mobiliado-para-aluguel-com-2-quartos-e-1-vaga-no-parque-sao-jose/10541": {
       "titulo": "NOVO",
-      "primeira_vez": "22/12/2026 07:14"
+      "primeira_vez": "23/12/2026 07:12"
+    },
+    "https://www.imovelnet.imb.br/imovel/casa-para-aluguel-com-varanda-e-vagas-de-garagem/9617": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "23/12/2026 07:12"
+    },
+    "https://www.imovelnet.imb.br/imovel/alugue-este-apartamento-com-3-quartos-e-80m-por-r2500-mes-no-bairro-estrela-dalva-em-belo-horizonte/4590": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "23/12/2026 07:12"
     },
     "https://www.imovelnet.imb.br/imovel/excelente-casa-com-02-pavimentos-e-area-gourmet-r1300000/5276": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "22/12/2026 07:14"
+      "primeira_vez": "23/12/2026 07:12"
     }
   },
   "a_mineira": {
@@ -2321,6 +2337,10 @@
     "https://www.amineiraimoveis.com.br/imovel/loja-para-alugar-30m-com-banheiro-bairro-havai-bh-havai-belo-horizonte-mg/181632": {
       "titulo": "1  30m²",
       "primeira_vez": "15/12/2026 20:06"
+    },
+    "https://www.amineiraimoveis.com.br/imovel/apartamento-para-locacao-2-quartos-sendo-1-suite-bairro-hvai-bh-havai-belo-horizonte-mg/181737": {
+      "titulo": "2  1  70m²",
+      "primeira_vez": "23/12/2026 07:12"
     }
   }
 }
