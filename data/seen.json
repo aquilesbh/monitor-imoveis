@@ -1370,6 +1370,10 @@
     "https://www.grimoveis.com.br/imovel/lote-a-venda-palmeiras-belo-horizonte-mg/65283": {
       "titulo": "< < < <",
       "primeira_vez": "14/12/2026 13:34"
+    },
+    "https://www.grimoveis.com.br/imovel/apartamento-a-venda-havai-belo-horizonte-mg/70879": {
+      "titulo": "NOVO",
+      "primeira_vez": "24/12/2026 05:00"
     }
   },
   "sensale": {
@@ -2084,6 +2088,10 @@
     "https://www.genesisimoveis.com.br/imovel/vende-se-cobertura-04-quartos-bairro-havai-bh-mg-r64900000/1975": {
       "titulo": "Cobertura | Havai - Belo Horizonte",
       "primeira_vez": "19/12/2026 04:11"
+    },
+    "https://www.genesisimoveis.com.br/imovel/cobertura-03-quartos-com-suite-no-bairro-salgado-filho-bh-mg-r110000000/5601": {
+      "titulo": "Cobertura | Salgado Filho - Belo Horizonte",
+      "primeira_vez": "24/12/2026 05:00"
     }
   },
   "vpr": {
@@ -2940,7 +2948,7 @@
       "primeira_vez": "14/08/2026 14:20"
     },
     "https://www.maltaimoveis.com.br/imovel/lote-a-venda-no-bairro-havai-de/9615": {
-      "titulo": "< < < <",
+      "titulo": "‹",
       "primeira_vez": "24/11/2026 08:47"
     },
     "https://www.maltaimoveis.com.br/imovel/apartamento-a-venda-no-bairro-palmeiras-3-quartos-1-suite-65m-e-lazer-completo/12306": {
@@ -8347,45 +8355,49 @@
       "titulo": "NOVO",
       "primeira_vez": "22/12/2026 05:09"
     },
-    "https://www.imovelnet.imb.br/imovel/apartamento-moderno-de-2-quartos-com-1-suite-e-lazer-completo/9475": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "23/12/2026 05:00"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/9024": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "23/12/2026 05:00"
-    },
     "https://www.imovelnet.imb.br/imovel/3-quartos-com-suite-no-vila-verdi-betania/10593": {
       "titulo": "NOVO",
       "primeira_vez": "23/12/2026 05:00"
     },
+    "https://www.imovelnet.imb.br/imovel/apartamento-2-quartos-lazer-completo/9024": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "24/12/2026 05:00"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-moderno-de-2-quartos-com-1-suite-e-lazer-completo/9475": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "24/12/2026 05:00"
+    },
     "https://www.imovelnet.imb.br/imovel/lindo-3-quartos-com-lazer-completo/8049": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "23/12/2026 05:00"
+      "primeira_vez": "24/12/2026 05:00"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-a-venda-3-quartos-2-vagas-no-aqua-clube-residencial-na-regiao-do-buritis/10493": {
       "titulo": "NOVO",
-      "primeira_vez": "23/12/2026 05:00"
+      "primeira_vez": "24/12/2026 05:00"
     },
     "https://www.imovelnet.imb.br/imovel/cobertura-com-excelente-custo-beneficio-no-bairro-buritis/4798": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "23/12/2026 05:00"
+      "primeira_vez": "24/12/2026 05:00"
     },
     "https://www.imovelnet.imb.br/imovel/area-privativa-150m2-3-quartos-espaco-gourmet/9673": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "23/12/2026 05:00"
-    },
-    "https://www.imovelnet.imb.br/imovel/apartamento-no-central-park-3-quartos-lazer-completo/9929": {
-      "titulo": "arrow_back_ios",
-      "primeira_vez": "23/12/2026 05:00"
+      "primeira_vez": "24/12/2026 05:00"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-de-3-quartos-com-suite-piscina-e-academia-em-belo-horizonte/10140": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "23/12/2026 05:00"
+      "primeira_vez": "24/12/2026 05:00"
+    },
+    "https://www.imovelnet.imb.br/imovel/apartamento-no-central-park-3-quartos-lazer-completo/9929": {
+      "titulo": "arrow_back_ios",
+      "primeira_vez": "24/12/2026 05:00"
+    },
+    "https://www.imovelnet.imb.br/imovel/cobertura-com-sol-da-manha-no-salgado-filho/10609": {
+      "titulo": "NOVO",
+      "primeira_vez": "24/12/2026 05:00"
     },
     "https://www.imovelnet.imb.br/imovel/apartamento-02-quartos-com-elavador/4496": {
       "titulo": "arrow_back_ios",
-      "primeira_vez": "23/12/2026 05:00"
+      "primeira_vez": "24/12/2026 05:00"
     }
   },
   "a_mineira": {
